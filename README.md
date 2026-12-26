@@ -1,5 +1,5 @@
 <a href="https://kars.bio">
-  <img src="https://uploader.kars.bio/raw/4s8kmbdxmr4hg25b" alt="Kars" width="100%">
+  <img src="https://uploader.kars.bio/raw/x3xtszzumrezjnkr" alt="Kars" width="100%">
 </a>
 
 Hey, I'm Kars, a developer in the UK. I design websites and apps, then build the front and the back of them. I'm a full-stack engineer by day, and I co-founded [Resynced](https://resynced.design).
