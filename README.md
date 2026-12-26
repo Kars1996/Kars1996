@@ -1,43 +1,34 @@
-<a href="https://kars.bio" align="center">
-  <img src="https://r2.resynced.design/cdn/01JVSG1JHV52YA12VFKVWV07T5.png" 
-    align="center"
-    >
-<a/>
+<a href="https://kars.bio">
+  <img src="[assets/banner.png](https://uploader.kars.bio/raw/4s8kmbdxmr4hg25b)" alt="Kars" width="100%">
+</a>
 
-<h1 align='center'>Hello! 👋</h1>
+Hey, I'm Kars, a developer in the UK. I design websites and apps, then build the front and the back of them. I'm a full-stack engineer by day, and I co-founded [Resynced](https://resynced.design).
 
-<h3 align='center'>I'm Kars</h3>
+### Open source
 
--   🌱 I'm a full time developer, (aspiring) app developer, and python/backend enjoyer.
--   🔭 I’m co-founded [Resynced.design](https://resynced.design) and am trying to scale it!
--   🧠 Working on improving my skills and design flare!
--   ⚔ I'm also a developer at numerous smaller projects. Currently developing something **coming soon**!
--   📫 You can contact me on Discord by adding Kars#1996 or check out my [Portfolio](https://kars.bio)
+- [**Uploader**](https://github.com/Kars1996/uploader): an invite only file host, with links that delete themselves and end-to-end encryption
+- [**Kensa**](https://github.com/Kars1996/kensa): a desktop app for reviewing GitHub, GitLab and Azure DevOps pull requests, risky files first
+- [**KARS ID**](https://github.com/Kars1996/kars-id): the packages that sign people in to my side projects with one account
+- [**create-kapp**](https://github.com/Kars1996/create-kapp): starts a new project from one of my templates
 
-_I mostly do private work but looking to join the OSS Community_
+### Also working on
 
-Built [**termed.me**](https://termed.me), working on [**defe.at**](https://defe.at), [**crash.ceo**](Https://crash.ceo) and much more!
+- [**Crash**](https://crash.ceo): profiles that go past a plain link in bio
+- [**Mist**](https://mist.rip): a Discord bot with a dashboard and a music player
+- **Defeat**: a link in bio, coming soon
 
-### My GitHub Statistics
+Most of my work is private, and the rest of what I can show is on [kars.bio](https://kars.bio). To get in touch, [message me on Discord](https://discord.com/users/718424168068284516) or email [hello@kars.bio](mailto:hello@kars.bio).
 
 <details>
-  <p align="center">  
-    <a href="https://github.com/kars1996">
-      <img alt="GitHub Stats" src="https://streak-stats.demolab.com/?user=kars1996&theme=dark&hide_border=true&border_radius=24"/>
-      <br />
-      <img alt="Github Languages" src="https://github-readme-stats.vercel.app/api/top-langs?username=kars1996&border_radius=24&layout=compact&langs_count=4&theme=dark&hide_border=true&order=2"
-    </a>
-  </p>
-  <p> Languages/Tools:</p>
-  <p><b>Python, CSS, JS, HTML, NodeJS, NextJS, React, React Native, TypeScript, C++, C, C#, Bash, Lua, Java, Rust, Go (Probably More lol) but I'm bad at most of them.</b></p>
-  I also take Discord Bot and Website commisions. Contact info found on my site.<b>
-  I also have over 300+ Private repos that i actively work on so don't worry about how much i code! You can always check my activity Graph
+<summary>Stats</summary>
+<br>
 
-  <p align="center">  
-    <a href="https://github.com/kars1996">
-      <img alt="CodeTime Badge" src="https://img.shields.io/endpoint?style=social&color=222&url=https%3A%2F%2Fapi.codetime.dev%2Fshield%3Fid%3D27237%26project%3D%26in=0">
-    </a>
-    <p align="center"><i><sub>Note: I have been using neovim more recently and therefore this is not accurate. Probably add 100 hours onto it.</sub></i></p>
-  </p>
-  
+<a href="https://github.com/Kars1996"><img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=kars1996&theme=dark&hide_border=true&border_radius=24"></a>
+
+Mostly TypeScript and Python. I've also used C++, C, C#, Bash, Lua, Java, Rust and Go, but I'm bad at most of them.
+
+<img alt="Time spent coding" src="https://img.shields.io/endpoint?style=social&color=222&url=https%3A%2F%2Fapi.codetime.dev%2Fshield%3Fid%3D27237%26project%3D%26in=0">
+
+<sub>I've been using Neovim, which this doesn't count. Probably add 100 hours.</sub>
+
 </details>
