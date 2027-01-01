@@ -10,6 +10,7 @@ Hey, I'm Kars, a developer in the UK. I design websites and apps, then build the
 - [**Kensa**](https://github.com/Kars1996/kensa): a desktop app for reviewing GitHub, GitLab and Azure DevOps pull requests, risky files first
 - [**KARS ID**](https://github.com/Kars1996/kars-id): the packages that sign people in to my side projects with one account
 - [**create-kapp**](https://github.com/Kars1996/create-kapp): starts a new project from one of my templates
+- [**Marker**](https://github.com/Kars1996/search): a fast, lightweight windows search app. built with GPUI in rust
 
 ### Also working on
 
